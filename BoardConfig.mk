@@ -165,8 +165,9 @@ ifeq ($(TW_DEFAULT_LANGUAGE),)
 TW_DEFAULT_LANGUAGE := en
 endif
 TW_DEFAULT_BRIGHTNESS := 200
-TWRP_INCLUDE_LOGCAT := true
-TARGET_USES_LOGD := true
+# Disabled on fox_16.0: logd crashes in a loop due to missing /etc/task_profiles.json
+# TWRP_INCLUDE_LOGCAT := true
+# TARGET_USES_LOGD := true
 TW_NO_SCREEN_BLANK := true
 TW_EXCLUDE_APEX := true
 TW_HAS_EDL_MODE := true
@@ -178,7 +179,7 @@ TW_LOAD_VENDOR_MODULES := "msm_drm.ko fts_touch_spi_k8.ko adsp_loader_dlkm.ko qt
 TW_CUSTOM_CPU_TEMP_PATH := "/sys/class/thermal/thermal_zone20/temp"
 TW_BATTERY_SYSFS_WAIT_SECONDS := 6
 TW_BACKUP_EXCLUSIONS := /data/fonts,/data/adb/ap,/data/adb/ksu
-TW_FRAMERATE := 120
+TW_FRAMERATE := 60
 TW_USE_MINUI_WITH_DRM := true
 RECOVERY_GRAPHICS_FORCE_USE_LINELENGTH := true
 TW_ENABLE_FS_COMPRESSION := true
