@@ -30,6 +30,7 @@ if [ -f $FOX_MANIFEST_ROOT/bootable/recovery/orangefox_defaults.go -a -f $FOX_MA
 	unset FOX_REPLACE_BUSYBOX_PS
 	unset FOX_USE_TWRP_RECOVERY_IMAGE_BUILDER
 	unset FOX_USE_ZIP_BINARY
+	unset FOX_USE_NANO_EDITOR
 
 	export TW_DEFAULT_LANGUAGE="en"
 	export LC_ALL="C"
@@ -67,7 +68,6 @@ if [ -f $FOX_MANIFEST_ROOT/bootable/recovery/orangefox_defaults.go -a -f $FOX_MA
 	export FOX_ENABLE_APP_MANAGER=1
 	export FOX_USE_BASH_SHELL=1
 	export FOX_ASH_IS_BASH=1
-	export FOX_USE_NANO_EDITOR=1
 	export FOX_USE_TAR_BINARY=1
 	export FOX_USE_SED_BINARY=1
 	export FOX_USE_XZ_UTILS=1
