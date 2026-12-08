@@ -34,7 +34,8 @@ $(call inherit-product, vendor/twrp/config/common.mk)
 
 PRODUCT_PACKAGES += \
     android.hardware.boot@1.1-impl.recovery \
-    android.hardware.boot@1.1-service
+    android.hardware.boot@1.1-service \
+    bootctrl.default.recovery
 
 # Prebuilt kernel is used in recovery
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
